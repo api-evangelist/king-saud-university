@@ -85,6 +85,12 @@ Everything profiled for King Saud University is published on APIs.io rather than
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [King Saud University Agentic Access](https://apis.io/agentic-access/king-saud-university/king-saud-university-agentic-access/)
+
 #### JSON Schema (1)
 
 The data models the API reads and writes.
@@ -96,6 +102,12 @@ The data models the API reads and writes.
 Linked-data contexts for the provider's vocabulary.
 
 - [King Saud University Context](https://apis.io/jsonld/king-saud-university/king-saud-university-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [King Saud University API Rules](https://apis.io/rules/king-saud-university/king-saud-university-rules/)
 
 #### Security (2)
 
@@ -142,18 +154,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 35.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 23.8 |
-| Contract governance | 18.2 |
-| Operational transparency | 21.1 |
+| Discoverability | 57.1 |
+| Contract quality | 26.7 |
+| Contract governance | 31.8 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 42.1 |
+| Access clarity | 46.8 |
 
-**Agent readiness 21.4** — agent-aware
+**Agent readiness 30.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -163,8 +175,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -176,8 +188,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 42.2** — Education & Research
+**Regulatory alignment 36.3** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/king-saud-university/](https://apis.io/providers/king-saud-university/).
 
